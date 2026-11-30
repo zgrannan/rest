@@ -124,6 +124,9 @@ Test-Suite test-rest
                 , unordered-containers
                 , text
                 , rest-rewrite
+                , tasty
+                , tasty-hunit
+                , tasty-quickcheck
                 , testlib
   other-modules:
     ExploredTerms
@@ -135,6 +138,7 @@ Test-Suite test-rest
     RPO
     RPOEquiv
     SMT
+    SMTExprInstances
     StrictOC
     WQO
 
