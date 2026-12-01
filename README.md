@@ -3,15 +3,13 @@ Haskell implementation for [REST: REwriting and Selecting Termination orderings]
 [rest-paper]: https://arxiv.org/abs/2202.05872
 
 This package provides functions to determine if a sequence of terms has a
-decreasing order. This is useful for automatic theorem provers that need to
-decide when to stop exploring a particular path in a proof.
+well-quasi ordering that makes it non-increasing. This is useful for automatic
+theorem provers that need to decide when to stop exploring a particular path in
+a proof.
 
 The main interface is `Language.REST.OCAlgebra`.
 
 ```Haskell
--- | Ordering Constraint Algebra: Operations to determine if there is a
---   well-quasi ordering that makes a sequence of terms non-increasing.
---
 -- @c@ is a type representing ordering constraints.
 --
 -- @a@ is the type of the terms in a sequence.
@@ -51,7 +49,7 @@ To run the REPL:
 cabal repl rest-rewrite:test:rest
 ```
 
-Then run a command that will place a graphs in the `graphs` folder.
+Then run a command. The following will place graphs in the `graphs` folder.
 
 ``` sh
 mkArithRESTGraph (Fuel 5) "example" "s(i) < s(j + s(i))" (withShowConstraints  defaultParams)
