@@ -1,7 +1,7 @@
 cabal-version:      2.2
 name:               rest-rewrite
 build-type:         Simple
-version:            0.4.5
+version:            0.5.0
 category:           Rewriting
 maintainer:         Zack Grannan <zgrannan@cs.ubc.ca>
 author:             Zack Grannan <zgrannan@cs.ubc.ca>
@@ -19,6 +19,8 @@ description:
 
 synopsis:           Rewriting library with online termination checking
 license-file:       LICENSE
+
+extra-doc-files: changelog.md
 
 extra-source-files:
   graphs/.DONOTDELETE
